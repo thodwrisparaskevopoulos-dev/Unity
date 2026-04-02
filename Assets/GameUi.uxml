@@ -1,0 +1,18 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/GameUiStyle.uss?fileID=7433441132597879392&amp;guid=8c65e92200929e44b89212dee2f20882&amp;type=3#GameUiStyle"/>
+    <ui:VisualElement style="flex-grow: 1; width: 400px;">
+        <ui:VisualElement name="HealthBarFill" style="flex-grow: 0; background-image: url(&quot;project://database/Assets/Ui/%CE%9A%CE%B1%CF%84%CE%B1%CE%B3%CF%81%CE%B1%CF%86%CE%AE.PNG?fileID=2800000&amp;guid=66089a8e1316caa4c817ddf099fc5502&amp;type=3#Καταγραφή&quot;); background-size: 500% 300%; position: absolute; left: 39px; width: 100%; height: 22px; transform-origin: right top; top: 17px; min-width: 0%; min-height: 0; max-width: 100%;">
+            <ui:VisualElement name="HealthBarBackground" class="healthbar-size" style="flex-grow: 1; position: absolute; height: 49px; background-image: url(&quot;project://database/Assets/Ui/85-852344_health-bar-png-game-health-bar-png-transparent.png?fileID=2800000&amp;guid=9522184c43e16d04695aeb66128b08fc&amp;type=3#85-852344_health-bar-png-game-health-bar-png-transparent&quot;); width: 467px; top: -17px; left: -40px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="LoadingScreen" style="position: absolute; width: 100%; height: 100%; background-color: rgba(128,128,128,0.7); display: none; flex-direction: column; justify-content: center; align-items: center;">
+            <ui:Label text="Press Enter to Continue" style="font-size: 48px; color: white; text-align: center; margin-bottom: 40px;"/>
+            <ui:Label text="WASD For Movement" style="font-size: 24px; color: white; text-align: center; margin-bottom: 10px;"/>
+            <ui:Label text="Press Shift For Crouch" style="font-size: 24px; color: white; text-align: center; margin-bottom: 10px;"/>
+            <ui:Label text="Press I To Open Inventory" style="font-size: 24px; color: white; text-align: center;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="Congratulations" style="position: absolute; width: 100%; height: 100%; background-color: rgba(128,128,128,0.7); display: none; justify-content: center; align-items: center;">
+            <ui:Label text="Congratulations You Finished" style="font-size: 48px; color: white; text-align: center;"/>
+        </ui:VisualElement>
+        <!-- Inventory panel can be added here as a VisualElement, initially hidden -->
+    </ui:VisualElement>
+</ui:UXML>
